@@ -1,16 +1,348 @@
-## Hi there 👋
+# Hi 👋, I'm Mann Jain
 
-<!--
-**mann-jain143/mann-jain143** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Future Full Stack Developer**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+* 🎓 Student passionate about tech
+* 💻 Learning Web Development & Java
+* 🌱 Currently learning SQL & JavaScript
+* 🤖 Interested in AI & Machine Learning
+
+---
+
+## 🚀 Skills
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,mysql,python" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+![Mann's GitHub stats](https://github-readme-stats.vercel.app/api?username=mann-jain143\&show_icons=true\&theme=tokyonight)
+
+---
+
+## 🔥 Streak Stats
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=mann-jain143\&theme=tokyonight)
+
+---
+
+## 📈 Most Used Languages
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mann-jain143\&layout=compact\&theme=tokyonight)
+
+---
+
+## 👀 Profile Views
+
+![Visitor Count](https://komarev.com/ghpvc/?username=mann-jain143\&color=blue)
+
+---
+
+## ✨ Fun Section
+
+💡 *“Code. Learn. Build. Repeat.”*
+
+---
+
+## 📫 Connect With Me
+
+* 💼 GitHub: https://github.com/mann-jain143
+
+---
+# Hi 👋, I'm Mann Jain
+
+🚀 **Future Full Stack Developer**
+
+---
+
+## 👨‍💻 About Me
+
+* 🎓 Student passionate about tech
+* 💻 Learning Web Development & Java
+* 🌱 Currently learning SQL & JavaScript
+* 🤖 Interested in AI & Machine Learning
+
+---
+
+## 🚀 Skills
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,mysql,python" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+![Mann's GitHub stats](https://github-readme-stats.vercel.app/api?username=mann-jain143\&show_icons=true\&theme=tokyonight)
+
+---
+
+## 🔥 Streak Stats
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=mann-jain143\&theme=tokyonight)
+
+---
+
+## 📈 Most Used Languages
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mann-jain143\&layout=compact\&theme=tokyonight)
+
+---
+
+## 👀 Profile Views
+
+![Visitor Count](https://komarev.com/ghpvc/?username=mann-jain143\&color=blue)
+
+---
+
+## ✨ Fun Section
+
+💡 *“Code. Learn. Build. Repeat.”*
+
+---
+
+## 📫 Connect With Me
+
+* 💼 GitHub: https://github.com/mann-jain143
+
+---
+# Hi 👋, I'm Mann Jain
+
+🚀 **Future Full Stack Developer**
+
+---
+
+## 👨‍💻 About Me
+
+* 🎓 Student passionate about tech
+* 💻 Learning Web Development & Java
+* 🌱 Currently learning SQL & JavaScript
+* 🤖 Interested in AI & Machine Learning
+
+---
+
+## 🚀 Skills
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,mysql,python" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+![Mann's GitHub stats](https://github-readme-stats.vercel.app/api?username=mann-jain143\&show_icons=true\&theme=tokyonight)
+
+---
+
+## 🔥 Streak Stats
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=mann-jain143\&theme=tokyonight)
+
+---
+
+## 📈 Most Used Languages
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mann-jain143\&layout=compact\&theme=tokyonight)
+
+---
+
+## 👀 Profile Views
+
+![Visitor Count](https://komarev.com/ghpvc/?username=mann-jain143\&color=blue)
+
+---
+
+## ✨ Fun Section
+
+💡 *“Code. Learn. Build. Repeat.”*
+
+---
+
+## 📫 Connect With Me
+
+* 💼 GitHub: https://github.com/mann-jain143
+
+---
+# Hi 👋, I'm Mann Jain
+
+🚀 **Future Full Stack Developer**
+
+---
+
+## 👨‍💻 About Me
+
+* 🎓 Student passionate about tech
+* 💻 Learning Web Development & Java
+* 🌱 Currently learning SQL & JavaScript
+* 🤖 Interested in AI & Machine Learning
+
+---
+
+## 🚀 Skills
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,mysql,python" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+![Mann's GitHub stats](https://github-readme-stats.vercel.app/api?username=mann-jain143\&show_icons=true\&theme=tokyonight)
+
+---
+
+## 🔥 Streak Stats
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=mann-jain143\&theme=tokyonight)
+
+---
+
+## 📈 Most Used Languages
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mann-jain143\&layout=compact\&theme=tokyonight)
+
+---
+
+## 👀 Profile Views
+
+![Visitor Count](https://komarev.com/ghpvc/?username=mann-jain143\&color=blue)
+
+---
+
+## ✨ Fun Section
+
+💡 *“Code. Learn. Build. Repeat.”*
+
+---
+
+## 📫 Connect With Me
+
+* 💼 GitHub: https://github.com/mann-jain143
+
+---
+# Hi 👋, I'm Mann Jain
+
+🚀 **Future Full Stack Developer**
+
+---
+
+## 👨‍💻 About Me
+
+* 🎓 Student passionate about tech
+* 💻 Learning Web Development & Java
+* 🌱 Currently learning SQL & JavaScript
+* 🤖 Interested in AI & Machine Learning
+
+---
+
+## 🚀 Skills
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,mysql,python" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+![Mann's GitHub stats](https://github-readme-stats.vercel.app/api?username=mann-jain143\&show_icons=true\&theme=tokyonight)
+
+---
+
+## 🔥 Streak Stats
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=mann-jain143\&theme=tokyonight)
+
+---
+
+## 📈 Most Used Languages
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mann-jain143\&layout=compact\&theme=tokyonight)
+
+---
+
+## 👀 Profile Views
+
+![Visitor Count](https://komarev.com/ghpvc/?username=mann-jain143\&color=blue)
+
+---
+
+## ✨ Fun Section
+
+💡 *“Code. Learn. Build. Repeat.”*
+
+---
+
+## 📫 Connect With Me
+
+* 💼 GitHub: https://github.com/mann-jain143
+
+---
+# Hi 👋, I'm Mann Jain
+
+🚀 **Future Full Stack Developer**
+
+---
+
+## 👨‍💻 About Me
+
+* 🎓 Student passionate about tech
+* 💻 Learning Web Development & Java
+* 🌱 Currently learning SQL & JavaScript
+* 🤖 Interested in AI & Machine Learning
+
+---
+
+## 🚀 Skills
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,mysql,python" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+![Mann's GitHub stats](https://github-readme-stats.vercel.app/api?username=mann-jain143\&show_icons=true\&theme=tokyonight)
+
+---
+
+## 🔥 Streak Stats
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=mann-jain143\&theme=tokyonight)
+
+---
+
+## 📈 Most Used Languages
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mann-jain143\&layout=compact\&theme=tokyonight)
+
+---
+
+## 👀 Profile Views
+
+![Visitor Count](https://komarev.com/ghpvc/?username=mann-jain143\&color=blue)
+
+---
+
+## ✨ Fun Section
+
+💡 *“Code. Learn. Build. Repeat.”*
+
+---
+
+## 📫 Connect With Me
+
+* 💼 GitHub: https://github.com/mann-jain143
+
+---
